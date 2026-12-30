@@ -51,8 +51,6 @@ const srmalito = {
 
 ### `> github_metrics`
 
-### `> github_metrics`
-
 <p align="center">
   <img height="170em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Srmalito&theme=tokyonight" alt="GitHub Stats" />
   <img height="170em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Srmalito&theme=tokyonight" alt="Top Languages" />
