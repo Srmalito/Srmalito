@@ -76,10 +76,3 @@ const srmalito = {
   <a href="mailto:luisromeroamasifuen@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact%20Me-06b6d4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://github.com/Srmalito">
-    <img src="https://img.shields.io/badge/GitHub-Srmalito-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=Srmalito&label=VIEWS&color=1e3a8a&style=for-the-badge" alt="Profile views" />
-</p>
-
-<br />
