@@ -65,14 +65,3 @@ const srmalito = {
 <p align="center">
   <sub>⚡ <b>I love connecting with new people</b> — feel free to say hi or collaborate on a project!</sub>
 </p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:1e3a8a,100:0f172a&height=110&section=footer" width="100%" />
-</p><p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=220&section=header&text=Srmalito&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Web%20Developer%20%E2%80%A2%20UI%2FUX%20Enthusiast%20%E2%80%A2%20Peru%20%F0%9F%87%B5%F0%9F%87%AA&descAlignY=62&descSize=18&animation=fadeIn" width="100%" />
-</p>
-
-<p align="center">
-  <a href="mailto:luisromeroamasifuen@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-06b6d4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
